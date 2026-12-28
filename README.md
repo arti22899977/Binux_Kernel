@@ -1,2 +1,9 @@
-# Binux_Kernel
-This is a kernel alpha but i think this can be popular kernel
+# Binux Kernel 🦀💙
+Собственное ядро ОС на C и Assembly. Архитектура: x86_64.
+Цель: 15 000 строк модульного кода.
+
+## Сборка
+make
+
+## Запуск
+make run
